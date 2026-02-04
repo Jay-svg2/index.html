@@ -3,9 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>Be My Valentine 💘</title>
+
+  <!-- Valentine Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Pacifico', cursive;
       background: linear-gradient(135deg, #ff9a9e, #fad0c4);
       height: 100vh;
       overflow: hidden;
@@ -42,8 +46,9 @@
     }
 
     button {
-      font-size: 1.2rem;
-      padding: 12px 25px;
+      font-family: 'Pacifico', cursive;
+      font-size: 1.4rem;
+      padding: 12px 28px;
       border: none;
       border-radius: 30px;
       cursor: pointer;
@@ -68,7 +73,7 @@
 
     #message {
       color: white;
-      font-size: 2rem;
+      font-size: 2.2rem;
       margin-top: 30px;
       display: none;
     }
@@ -86,6 +91,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <div>
@@ -114,41 +120,4 @@
 
     // Fade in sequence
     window.onload = () => {
-      intro.style.opacity = 1;
-      setTimeout(() => {
-        valentine.style.opacity = 1;
-        buttons.style.opacity = 1;
-      }, 1500);
-    };
-
-    function runAway() {
-      scale += 0.15;
-      yesButton.style.transform = `translateX(-50%) scale(${scale})`;
-
-      const x = Math.random() * (window.innerWidth - 100);
-      const y = Math.random() * (window.innerHeight - 100);
-      noButton.style.left = x + "px";
-      noButton.style.top = y + "px";
-    }
-
-    function yesClicked() {
-      buttons.style.display = "none";
-      document.getElementById("message").style.display = "block";
-    }
-
-    function createHeart() {
-      const heart = document.createElement("div");
-      heart.className = "heart";
-      heart.innerHTML = "💖";
-      heart.style.left = Math.random() * 100 + "vw";
-      heart.style.fontSize = Math.random() * 20 + 15 + "px";
-      heart.style.animationDuration = Math.random() * 3 + 4 + "s";
-      document.body.appendChild(heart);
-      setTimeout(() => heart.remove(), 7000);
-    }
-
-    setInterval(createHeart, 300);
-  </script>
-
-</body>
-</html>
+      intro.style.opacity = 1
